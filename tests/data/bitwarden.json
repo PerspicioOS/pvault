@@ -1,0 +1,171 @@
+{
+  "encrypted": false,
+  "folders": [
+    {
+      "id": "35352aec-5857-4bfa-a15b-333a52eae352",
+      "name": "Trabalho/Servidores"
+    },
+    {
+      "id": "cfca1d67-7735-4bef-9c24-7333a0f748f6",
+      "name": "Pessoal"
+    }
+  ],
+  "items": [
+    {
+      "passwordHistory": null,
+      "revisionDate": "2026-01-30T14:09:33.753Z",
+      "creationDate": "2025-01-30T11:23:54.416Z",
+      "deletedDate": null,
+      "id": "18415f9d-794d-4574-b44c-50258ce6486d",
+      "organizationId": null,
+      "folderId": "35352aec-5857-4bfa-a15b-333a52eae352",
+      "type": 1,
+      "reprompt": 0,
+      "name": "GitHub",
+      "notes": "linha 1\nlinha 2",
+      "favorite": true,
+      "collectionIds": null,
+      "login": {
+        "uris": [
+          {
+            "match": null,
+            "uri": "https://github.com"
+          },
+          {
+            "match": null,
+            "uri": "https://gist.github.com"
+          }
+        ],
+        "username": "ana@exemplo.com",
+        "password": "s3nh@ \"ção\", <&>",
+        "totp": "JBSWY3DPEHPK3PXP",
+        "fido2Credentials": [
+          {
+            "credentialId": "x"
+          }
+        ]
+      },
+      "fields": [
+        {
+          "name": "Dica",
+          "value": "a mesma",
+          "type": 0,
+          "linkedId": null
+        },
+        {
+          "name": "PIN",
+          "value": "0000",
+          "type": 1,
+          "linkedId": null
+        },
+        {
+          "name": "Ligado",
+          "value": null,
+          "type": 3,
+          "linkedId": 100
+        }
+      ]
+    },
+    {
+      "passwordHistory": null,
+      "revisionDate": "2026-01-30T14:09:33.753Z",
+      "creationDate": "2025-01-30T11:23:54.416Z",
+      "deletedDate": null,
+      "id": "9562c55b-bf54-447a-99d3-cdcf2df46e62",
+      "organizationId": null,
+      "folderId": "cfca1d67-7735-4bef-9c24-7333a0f748f6",
+      "type": 1,
+      "reprompt": 0,
+      "name": "Steam",
+      "notes": null,
+      "favorite": false,
+      "collectionIds": null,
+      "login": {
+        "uris": null,
+        "username": "jogador",
+        "password": "x",
+        "totp": "steam://JRZCL47CMXVOQMNP"
+      }
+    },
+    {
+      "passwordHistory": null,
+      "revisionDate": "2026-01-30T14:09:33.753Z",
+      "creationDate": "2025-01-30T11:23:54.416Z",
+      "deletedDate": null,
+      "id": "25c9ba2c-51d2-40d4-b364-0f59ac94deb1",
+      "organizationId": null,
+      "folderId": null,
+      "type": 1,
+      "reprompt": 0,
+      "name": "2FA estranho",
+      "notes": null,
+      "favorite": false,
+      "collectionIds": null,
+      "login": {
+        "username": "u",
+        "password": "p",
+        "totp": "não é base32!"
+      }
+    },
+    {
+      "passwordHistory": null,
+      "revisionDate": "2026-01-30T14:09:33.753Z",
+      "creationDate": "2025-01-30T11:23:54.416Z",
+      "deletedDate": null,
+      "id": "15a37296-119c-4ad9-bc5f-a126d4ae40c4",
+      "organizationId": null,
+      "folderId": null,
+      "type": 2,
+      "reprompt": 0,
+      "name": "Nota",
+      "notes": "texto secreto",
+      "favorite": false,
+      "collectionIds": null,
+      "secureNote": {
+        "type": 0
+      }
+    },
+    {
+      "passwordHistory": null,
+      "revisionDate": "2026-01-30T14:09:33.753Z",
+      "creationDate": "2025-01-30T11:23:54.416Z",
+      "deletedDate": null,
+      "id": "1bce391b-65a2-4ed3-9ca5-dba7a0c69c98",
+      "organizationId": null,
+      "folderId": null,
+      "type": 3,
+      "reprompt": 0,
+      "name": "Cartão",
+      "notes": null,
+      "favorite": false,
+      "collectionIds": null,
+      "card": {
+        "cardholderName": "ANA",
+        "brand": "Visa",
+        "number": "4242424242424242",
+        "expMonth": "4",
+        "expYear": "2030",
+        "code": "123"
+      }
+    },
+    {
+      "passwordHistory": null,
+      "revisionDate": "2026-01-30T14:09:33.753Z",
+      "creationDate": "2025-01-30T11:23:54.416Z",
+      "deletedDate": "2026-02-01T00:00:00Z",
+      "id": "0e957dde-dddd-450e-90f7-f896142113bd",
+      "organizationId": null,
+      "folderId": null,
+      "type": 1,
+      "reprompt": 0,
+      "name": "Apagado",
+      "notes": null,
+      "favorite": false,
+      "collectionIds": null,
+      "login": {
+        "username": "u",
+        "password": "p"
+      }
+    }
+  ]
+}

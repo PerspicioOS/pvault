@@ -1,0 +1,208 @@
+********* Start testing of TestApp *********
+Config: Using QtTest library 6.8.2, Qt 6.8.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 14.2.0), debian 13
+PASS   : TestApp::initTestCase()
+QWARN  : TestApp::idleLock() Mouse event at 5, 5 occurs outside target window (0x0).
+PASS   : TestApp::idleLock()
+PASS   : TestApp::suspendAndScreenLock()
+PASS   : TestApp::clipboardExpires()
+PASS   : TestApp::vaultsAreIndependent()
+PASS   : TestApp::unlockTogetherIsOptional()
+PASS   : TestApp::lockDuringUnlock()
+PASS   : TestApp::importSplitsAndExportAsksPassword()
+PASS   : TestApp::hotpCounterIsSaved()
+PASS   : TestApp::search()
+PASS   : TestApp::onlyWebAddressesOpen()
+QWARN  : TestApp::window() kf.windowsystem: Could not find any platform plugin
+PASS   : TestApp::window()
+PASS   : TestApp::cleanupTestCase()
+Totals: 13 passed, 0 failed, 0 skipped, 0 blacklisted, 33904ms
+********* Finished testing of TestApp *********
+********* Start testing of TestSecurity *********
+Config: Using QtTest library 6.8.2, Qt 6.8.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 14.2.0), debian 13
+PASS   : TestSecurity::initTestCase()
+PASS   : TestSecurity::uncertainQueue()
+PASS   : TestSecurity::uncertainPair()
+PASS   : TestSecurity::restoreAuthenticatesFirst()
+PASS   : TestSecurity::restoreFromTheWindow()
+PASS   : TestSecurity::concurrentProcessesLoseNothing()
+PASS   : TestSecurity::foreignProgramIsNotOverwritten()
+PASS   : TestSecurity::killedWhileSaving()
+PASS   : TestSecurity::failedWriteChangesNothing()
+PASS   : TestSecurity::sensitiveFilesArePrivate()
+PASS   : TestSecurity::exportsNeverFollowLinks()
+PASS   : TestSecurity::ambiguousTemporaryIsPreserved()
+PASS   : TestSecurity::keyDerivationLimits()
+PASS   : TestSecurity::demandingVaultAsks()
+PASS   : TestSecurity::nothingAfterTheEnd()
+SKIP   : TestSecurity::secretsLeaveMemory() o AddressSanitizer guarda de propósito a memória liberada
+PASS   : TestSecurity::processProtection()
+PASS   : TestSecurity::heavyWorkLeavesTheWindowFree()
+PASS   : TestSecurity::conflictStillAsks()
+PASS   : TestSecurity::imageLimits()
+PASS   : TestSecurity::importIsAllOrNothing()
+PASS   : TestSecurity::moveCodeIsAllOrNothing()
+PASS   : TestSecurity::duplicatesAreComparedInFull()
+PASS   : TestSecurity::importLimits()
+PASS   : TestSecurity::inconsistentCsv(coluna a menos)
+PASS   : TestSecurity::inconsistentCsv(coluna a mais)
+PASS   : TestSecurity::inconsistentCsv(texto depois das aspas)
+PASS   : TestSecurity::inconsistentCsv(aspas soltas)
+PASS   : TestSecurity::inconsistentCsv(aspas sem fim)
+PASS   : TestSecurity::inconsistentCsv(cabecalho repetido)
+PASS   : TestSecurity::legitimateCsv()
+PASS   : TestSecurity::formulasAreReportedNotChanged()
+PASS   : TestSecurity::entropyIsExact()
+PASS   : TestSecurity::weakMasterPasswords()
+PASS   : TestSecurity::oldBackupsKeepTheOldPassword()
+PASS   : TestSecurity::hotpCounterNeverWraps()
+PASS   : TestSecurity::doubleClickUsesOneCode()
+PASS   : TestSecurity::base32()
+PASS   : TestSecurity::googleMigrationRejectsUnknown()
+PASS   : TestSecurity::sixDigitsByDefault()
+PASS   : TestSecurity::sleepProtectionProblemsAreReported()
+PASS   : TestSecurity::clipboardKeepsWhatThePersonCopied()
+PASS   : TestSecurity::localSocket()
+PASS   : TestSecurity::urlsWithCredentialsDoNotOpen()
+PASS   : TestSecurity::cleanupTestCase()
+Totals: 44 passed, 0 failed, 1 skipped, 0 blacklisted, 41195ms
+********* Finished testing of TestSecurity *********
+********* Start testing of TestVault *********
+Config: Using QtTest library 6.8.2, Qt 6.8.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 14.2.0), debian 13
+PASS   : TestVault::initTestCase()
+PASS   : TestVault::entries()
+PASS   : TestVault::otpForms()
+PASS   : TestVault::importSkipsDuplicates()
+PASS   : TestVault::createAndReopen()
+PASS   : TestVault::changePassword()
+PASS   : TestVault::failedWriteChangesNothing()
+PASS   : TestVault::failingChangeIsRolledBack()
+PASS   : TestVault::conflict()
+PASS   : TestVault::backupsAndRecovery()
+PASS   : TestVault::symlinkIsKept()
+PASS   : TestVault::cleanupTestCase()
+Totals: 12 passed, 0 failed, 0 skipped, 0 blacklisted, 2403ms
+********* Finished testing of TestVault *********
+********* Start testing of TestKdbx *********
+Config: Using QtTest library 6.8.2, Qt 6.8.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 14.2.0), debian 13
+PASS   : TestKdbx::initTestCase()
+PASS   : TestKdbx::opens(Argon2d + AES-256)
+PASS   : TestKdbx::opens(Argon2id + ChaCha20)
+PASS   : TestKdbx::opens(arquivo-chave 2.0)
+PASS   : TestKdbx::wrongKey()
+PASS   : TestKdbx::corruption()
+PASS   : TestKdbx::hostileHeaders()
+PASS   : TestKdbx::xmlIsStrict()
+PASS   : TestKdbx::unknownDataSurvives()
+PASS   : TestKdbx::keyFiles()
+PASS   : TestKdbx::keepassxcReadsOurs()
+PASS   : TestKdbx::weReadKeepassxc()
+PASS   : TestKdbx::cleanupTestCase()
+Totals: 13 passed, 0 failed, 0 skipped, 0 blacklisted, 1286ms
+********* Finished testing of TestKdbx *********
+********* Start testing of Integrity *********
+Config: Using QtTest library 6.8.2, Qt 6.8.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 14.2.0), debian 13
+PASS   : Integrity::initTestCase()
+PASS   : Integrity::profile()
+PASS   : Integrity::eraseOnException()
+PASS   : Integrity::exportFailure()
+PASS   : Integrity::allocation()
+PASS   : Integrity::secrets()
+PASS   : Integrity::io()
+PASS   : Integrity::conflicts()
+PASS   : Integrity::oppositeOrder()
+PASS   : Integrity::recovery(before-first)
+PASS   : Integrity::recovery(between)
+PASS   : Integrity::recovery(foreign)
+PASS   : Integrity::recovery(damaged)
+PASS   : Integrity::cleanupTestCase()
+Totals: 14 passed, 0 failed, 0 skipped, 0 blacklisted, 727ms
+********* Finished testing of Integrity *********
+********* Start testing of TestOtp *********
+Config: Using QtTest library 6.8.2, Qt 6.8.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 14.2.0), debian 13
+PASS   : TestOtp::initTestCase()
+PASS   : TestOtp::hotp()
+PASS   : TestOtp::totp()
+PASS   : TestOtp::base32()
+PASS   : TestOtp::uri()
+PASS   : TestOtp::googleMigration()
+PASS   : TestOtp::qrImages()
+PASS   : TestOtp::cleanupTestCase()
+Totals: 8 passed, 0 failed, 0 skipped, 0 blacklisted, 185ms
+********* Finished testing of TestOtp *********
+********* Start testing of TestCrypto *********
+Config: Using QtTest library 6.8.2, Qt 6.8.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 14.2.0), debian 13
+PASS   : TestCrypto::initTestCase()
+PASS   : TestCrypto::hashes()
+PASS   : TestCrypto::aesCbc()
+PASS   : TestCrypto::aesGcm()
+PASS   : TestCrypto::streams()
+PASS   : TestCrypto::argon2Vectors()
+PASS   : TestCrypto::otherKdfs()
+PASS   : TestCrypto::limits()
+PASS   : TestCrypto::secretstream()
+PASS   : TestCrypto::secretMemory()
+PASS   : TestCrypto::generator()
+PASS   : TestCrypto::cleanupTestCase()
+Totals: 12 passed, 0 failed, 0 skipped, 0 blacklisted, 116ms
+********* Finished testing of TestCrypto *********
+********* Start testing of TestTransfer *********
+Config: Using QtTest library 6.8.2, Qt 6.8.2 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 14.2.0), debian 13
+PASS   : TestTransfer::initTestCase()
+PASS   : TestTransfer::detection(argon2d-aes.kdbx)
+PASS   : TestTransfer::detection(bitwarden.json)
+PASS   : TestTransfer::detection(bitwarden-pbkdf2.json)
+PASS   : TestTransfer::detection(bitwarden-argon2.json)
+PASS   : TestTransfer::detection(bitwarden.csv)
+PASS   : TestTransfer::detection(proton-pass.zip)
+PASS   : TestTransfer::detection(proton-pass.csv)
+PASS   : TestTransfer::detection(firefox.csv)
+PASS   : TestTransfer::detection(chrome.csv)
+PASS   : TestTransfer::detection(aegis.json)
+PASS   : TestTransfer::detection(aegis-cifrado.json)
+PASS   : TestTransfer::detection(2fas.2fas)
+PASS   : TestTransfer::detection(2fas-cifrado.2fas)
+PASS   : TestTransfer::detection(ente.txt)
+PASS   : TestTransfer::detection(ente-cifrado.json)
+PASS   : TestTransfer::detection(proton-authenticator.json)
+PASS   : TestTransfer::detection(proton-authenticator-cifrado.json)
+PASS   : TestTransfer::refusals()
+PASS   : TestTransfer::wrongPasswords()
+PASS   : TestTransfer::bitwarden(bitwarden.json)
+PASS   : TestTransfer::bitwarden(bitwarden-pbkdf2.json)
+PASS   : TestTransfer::bitwarden(bitwarden-argon2.json)
+PASS   : TestTransfer::bitwarden(bitwarden.csv)
+PASS   : TestTransfer::protonPass()
+PASS   : TestTransfer::browsers()
+PASS   : TestTransfer::keepassxcCsv()
+PASS   : TestTransfer::authenticators(aegis.json)
+PASS   : TestTransfer::authenticators(aegis-cifrado.json)
+PASS   : TestTransfer::authenticators(2fas.2fas)
+PASS   : TestTransfer::authenticators(2fas-cifrado.2fas)
+PASS   : TestTransfer::authenticators(ente.txt)
+PASS   : TestTransfer::authenticators(ente-cifrado.json)
+PASS   : TestTransfer::authenticators(proton-authenticator.json)
+PASS   : TestTransfer::authenticators(proton-authenticator-cifrado.json)
+PASS   : TestTransfer::exportsRoundTrip(senhas/kdbx)
+PASS   : TestTransfer::exportsRoundTrip(senhas/bitwarden-enc)
+PASS   : TestTransfer::exportsRoundTrip(senhas/bitwarden)
+PASS   : TestTransfer::exportsRoundTrip(senhas/protonpass)
+PASS   : TestTransfer::exportsRoundTrip(senhas/firefox)
+PASS   : TestTransfer::exportsRoundTrip(senhas/chrome)
+PASS   : TestTransfer::exportsRoundTrip(2fa/kdbx)
+PASS   : TestTransfer::exportsRoundTrip(2fa/aegis-enc)
+PASS   : TestTransfer::exportsRoundTrip(2fa/aegis)
+PASS   : TestTransfer::exportsRoundTrip(2fa/ente-enc)
+PASS   : TestTransfer::exportsRoundTrip(2fa/ente)
+PASS   : TestTransfer::exportsRoundTrip(2fa/protonauth-enc)
+PASS   : TestTransfer::exportsRoundTrip(2fa/protonauth)
+PASS   : TestTransfer::exportsRoundTrip(2fa/2fas)
+PASS   : TestTransfer::googleQr()
+PASS   : TestTransfer::damagedFiles()
+SKIP   : TestTransfer::references() PVAULT_REFERENCES não definido
+PASS   : TestTransfer::cleanupTestCase()
+Totals: 52 passed, 0 failed, 1 skipped, 0 blacklisted, 19418ms
+********* Finished testing of TestTransfer *********
+100% tests passed, 0 tests failed out of 8
+
+Total Test time (real) =  53.45 sec
+preserved

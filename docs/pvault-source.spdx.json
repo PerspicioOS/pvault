@@ -1,0 +1,408 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "pvault-0.1.3-source-direct-runtime",
+  "documentNamespace": "https://spdx.org/spdxdocs/pvault-4970fb92-00e5-4299-91c3-ab8a0f3017ea",
+  "creationInfo": {
+    "created": "2026-12-26T12:20:00Z",
+    "creators": [
+      "Tool: PVault-source-inventory-0.1.3"
+    ]
+  },
+  "comment": "Direct runtime components of the Debian 13 test build. Excludes transitive dependencies, toolchain and tests. Generate the binary SBOM separately with tools/sbom.py.",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-pvault",
+      "name": "pvault",
+      "versionInfo": "0.1.3",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-libarchive13t64",
+      "name": "libarchive13t64",
+      "versionInfo": "3.7.4-4+deb13u1",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-libargon2-1",
+      "name": "libargon2-1",
+      "versionInfo": "0~20190702+dfsg-4+b2",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-libc6",
+      "name": "libc6",
+      "versionInfo": "2.41-12+deb13u4",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-libgcc-s1",
+      "name": "libgcc-s1",
+      "versionInfo": "14.2.0-19",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-libqt6core6t64",
+      "name": "libqt6core6t64",
+      "versionInfo": "6.8.2+dfsg-9+deb13u2",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-libqt6dbus6",
+      "name": "libqt6dbus6",
+      "versionInfo": "6.8.2+dfsg-9+deb13u2",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-libqt6gui6",
+      "name": "libqt6gui6",
+      "versionInfo": "6.8.2+dfsg-9+deb13u2",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-libqt6network6",
+      "name": "libqt6network6",
+      "versionInfo": "6.8.2+dfsg-9+deb13u2",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-libqt6qml6",
+      "name": "libqt6qml6",
+      "versionInfo": "6.8.2+dfsg-7",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-libqt6quick6",
+      "name": "libqt6quick6",
+      "versionInfo": "6.8.2+dfsg-7",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-libqt6quickcontrols2-6",
+      "name": "libqt6quickcontrols2-6",
+      "versionInfo": "6.8.2+dfsg-7",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-libsodium23",
+      "name": "libsodium23",
+      "versionInfo": "1.0.18-1+deb13u1",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-libssl3t64",
+      "name": "libssl3t64",
+      "versionInfo": "3.5.7-1~deb13u3",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-libstdcpp6",
+      "name": "libstdc++6",
+      "versionInfo": "14.2.0-19",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-libzxcvbn0",
+      "name": "libzxcvbn0",
+      "versionInfo": "2.5+dfsg-2+b2",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-libzxing3",
+      "name": "libzxing3",
+      "versionInfo": "2.3.0-4",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-qml6-module-perspicio-ui",
+      "name": "qml6-module-perspicio-ui",
+      "versionInfo": "0.1.4",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-qml6-module-qtqml-workerscript",
+      "name": "qml6-module-qtqml-workerscript",
+      "versionInfo": "6.8.2+dfsg-7",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-qml6-module-qtquick",
+      "name": "qml6-module-qtquick",
+      "versionInfo": "6.8.2+dfsg-7",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-qml6-module-qtquick-controls",
+      "name": "qml6-module-qtquick-controls",
+      "versionInfo": "6.8.2+dfsg-7",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-qml6-module-qtquick-layouts",
+      "name": "qml6-module-qtquick-layouts",
+      "versionInfo": "6.8.2+dfsg-7",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-qml6-module-qtquick-templates",
+      "name": "qml6-module-qtquick-templates",
+      "versionInfo": "6.8.2+dfsg-7",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-qml6-module-qtquick-window",
+      "name": "qml6-module-qtquick-window",
+      "versionInfo": "6.8.2+dfsg-7",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-qt6-svg-plugins",
+      "name": "qt6-svg-plugins",
+      "versionInfo": "6.8.2-3",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-zlib1g",
+      "name": "zlib1g",
+      "versionInfo": "1:1.3.dfsg+really1.3.1-1+deb13u1",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-pvault"
+    },
+    {
+      "spdxElementId": "SPDXRef-pvault",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-libarchive13t64"
+    },
+    {
+      "spdxElementId": "SPDXRef-pvault",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-libargon2-1"
+    },
+    {
+      "spdxElementId": "SPDXRef-pvault",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-libc6"
+    },
+    {
+      "spdxElementId": "SPDXRef-pvault",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-libgcc-s1"
+    },
+    {
+      "spdxElementId": "SPDXRef-pvault",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-libqt6core6t64"
+    },
+    {
+      "spdxElementId": "SPDXRef-pvault",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-libqt6dbus6"
+    },
+    {
+      "spdxElementId": "SPDXRef-pvault",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-libqt6gui6"
+    },
+    {
+      "spdxElementId": "SPDXRef-pvault",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-libqt6network6"
+    },
+    {
+      "spdxElementId": "SPDXRef-pvault",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-libqt6qml6"
+    },
+    {
+      "spdxElementId": "SPDXRef-pvault",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-libqt6quick6"
+    },
+    {
+      "spdxElementId": "SPDXRef-pvault",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-libqt6quickcontrols2-6"
+    },
+    {
+      "spdxElementId": "SPDXRef-pvault",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-libsodium23"
+    },
+    {
+      "spdxElementId": "SPDXRef-pvault",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-libssl3t64"
+    },
+    {
+      "spdxElementId": "SPDXRef-pvault",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-libstdcpp6"
+    },
+    {
+      "spdxElementId": "SPDXRef-pvault",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-libzxcvbn0"
+    },
+    {
+      "spdxElementId": "SPDXRef-pvault",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-libzxing3"
+    },
+    {
+      "spdxElementId": "SPDXRef-pvault",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-qml6-module-perspicio-ui"
+    },
+    {
+      "spdxElementId": "SPDXRef-pvault",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-qml6-module-qtqml-workerscript"
+    },
+    {
+      "spdxElementId": "SPDXRef-pvault",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-qml6-module-qtquick"
+    },
+    {
+      "spdxElementId": "SPDXRef-pvault",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-qml6-module-qtquick-controls"
+    },
+    {
+      "spdxElementId": "SPDXRef-pvault",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-qml6-module-qtquick-layouts"
+    },
+    {
+      "spdxElementId": "SPDXRef-pvault",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-qml6-module-qtquick-templates"
+    },
+    {
+      "spdxElementId": "SPDXRef-pvault",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-qml6-module-qtquick-window"
+    },
+    {
+      "spdxElementId": "SPDXRef-pvault",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-qt6-svg-plugins"
+    },
+    {
+      "spdxElementId": "SPDXRef-pvault",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-zlib1g"
+    }
+  ]
+}

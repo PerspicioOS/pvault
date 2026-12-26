@@ -1,0 +1,4 @@
+type,name,url,email,username,password,note,totp,createTime,modifyTime,vault
+login,Loja,"https://loja.exemplo, https://b.exemplo",ana@exemplo.com,ana,"çé""',",nota,otpauth://totp/Loja:ana?secret=JBSWY3DPEHPK3PXP,1724231555,1724231600,Pessoal
+note,Lembrete,,,,,texto secreto,,1724231555,1724231600,Pessoal
+creditCard,Cartão,,,,,"{""cardholderName"":""ANA"",""cardType"":0,""number"":""4242424242424242"",""verificationNumber"":""123"",""note"":""n""}",,1724231555,1724231600,Pessoal

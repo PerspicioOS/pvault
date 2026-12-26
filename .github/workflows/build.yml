@@ -1,0 +1,152 @@
+name: Build PVault
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'v*'
+
+  schedule:
+    # Compila, testa e verifica falhas conhecidas toda semana, mesmo sem mudanças no código
+    - cron: '20 5 * * 1'
+
+permissions:
+  contents: read
+
+jobs:
+  image:
+    runs-on: ubuntu-latest
+
+    outputs:
+      name: ${{ steps.read.outputs.name }}
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+
+      - name: Read pinned build image
+        id: read
+        run: |
+          name=$(awk '$1=="FROM" {print $2; exit}' ci/Dockerfile)
+
+          echo "$name" | grep -Eq '^debian:13@sha256:[0-9a-f]{64}$'
+          echo "name=$name" >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: image
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+
+    container:
+      image: ${{ needs.image.outputs.name }}
+
+    steps:
+      - name: Prepare environment
+        run: |
+          apt-get update
+          apt-get upgrade -y
+          apt-get install -y \
+            ca-certificates curl gnupg git \
+            build-essential dpkg-dev devscripts \
+            debsecan python3
+
+      - name: Checkout source
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+
+      - name: Configure Perspicio APT
+        run: |
+          mkdir -p /usr/share/keyrings
+
+          curl -fsSL \
+            https://perspicioos.github.io/perspicio-apt/perspicio-archive-keyring.gpg \
+            -o /tmp/perspicio-keyring.gpg
+
+          fingerprint=$(gpg --batch --show-keys \
+            --with-colons /tmp/perspicio-keyring.gpg \
+            | awk -F: '$1=="fpr" {print $10; exit}')
+
+          test "$fingerprint" = \
+            "928835D6B1895DBEF26A6A0BDA7142CEA4858DE9"
+
+          install -m 0644 /tmp/perspicio-keyring.gpg \
+            /usr/share/keyrings/perspicio-archive-keyring.gpg
+
+          echo "deb [signed-by=/usr/share/keyrings/perspicio-archive-keyring.gpg] https://perspicioos.github.io/perspicio-apt trixie main" \
+            > /etc/apt/sources.list.d/perspicio.list
+
+          apt-get update
+
+      - name: Install build dependencies
+        run: |
+          apt-get build-dep -y .
+
+      - name: Validate version
+        run: |
+          version=$(dpkg-parsechangelog -S Version)
+          echo "Package version: $version"
+
+          if [ "$GITHUB_REF_TYPE" = "tag" ]; then
+            test "$GITHUB_REF_NAME" = "v$version"
+          fi
+
+      - name: Build and test
+        run: |
+          dpkg-buildpackage -us -uc -b
+
+      - name: Validate packages
+        run: |
+          mkdir -p artifacts
+          cp ../*.deb artifacts/
+
+          cd artifacts
+
+          for package in *.deb; do
+            dpkg-deb --info "$package"
+          done
+
+          sha256sum *.deb > SHA256SUMS
+          sha256sum -c SHA256SUMS
+
+      - name: Generate SBOM
+        run: |
+          package=$(ls artifacts/pvault_*.deb)
+
+          SOURCE_DATE_EPOCH=$(dpkg-parsechangelog -S Timestamp) \
+            python3 -I tools/sbom.py "$package" \
+            > artifacts/pvault.spdx.json
+
+          python3 -m json.tool artifacts/pvault.spdx.json > /dev/null
+
+      - name: Check known vulnerabilities
+        run: |
+          tools/check-vulnerabilities.sh artifacts/pvault_*.deb trixie
+
+      - name: Generate build provenance
+        if: github.event_name != 'schedule'
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6
+        with:
+          subject-path: artifacts/*.deb
+
+      - name: Attest SBOM
+        if: github.event_name != 'schedule'
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6
+        with:
+          subject-path: artifacts/pvault_*.deb
+          sbom-path: artifacts/pvault.spdx.json
+
+      - name: Upload build artifacts
+        if: github.event_name != 'schedule'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: pvault-debian13-amd64
+          path: artifacts/
+          if-no-files-found: error
+          retention-days: 30

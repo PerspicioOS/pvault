@@ -1,0 +1,56 @@
+Source: pvault
+Section: utils
+Priority: optional
+Maintainer: Perspicio OS <contato@perspicio.invalid>
+Build-Depends: debhelper-compat (= 13),
+               cmake (>= 3.21),
+               ninja-build,
+               pkgconf,
+               qt6-base-dev (>= 6.7),
+               qt6-declarative-dev (>= 6.7),
+               qt6-declarative-dev-tools (>= 6.7),
+               libssl-dev (>= 3.0),
+               libsodium-dev (>= 1.0.18),
+               libargon2-dev,
+               zlib1g-dev,
+               libzxing-dev (>= 2.2),
+               libarchive-dev,
+               libzxcvbn-dev,
+               qml6-module-perspicio-ui (>= 0.1.4),
+               dbus-daemon <!nocheck>,
+               keepassxc-minimal <!nocheck> | keepassxc-full <!nocheck>,
+               qml6-module-qtquick <!nocheck>,
+               qml6-module-qtquick-controls <!nocheck>,
+               qml6-module-qtquick-layouts <!nocheck>,
+               qml6-module-qtquick-templates <!nocheck>,
+               qml6-module-qtquick-window <!nocheck>,
+               qml6-module-qtqml-workerscript <!nocheck>,
+               qt6-svg-plugins <!nocheck>
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://github.com/PerspicioOS/pvault
+Vcs-Git: https://github.com/PerspicioOS/pvault.git
+
+Package: pvault
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends},
+         qml6-module-qtquick,
+         qml6-module-qtquick-controls,
+         qml6-module-qtquick-layouts,
+         qml6-module-qtquick-templates,
+         qml6-module-qtquick-window,
+         qml6-module-qtqml-workerscript,
+         qml6-module-perspicio-ui (>= 0.1.4),
+         qml6-module-perspicio-ui (<< 0.2~),
+         qt6-svg-plugins
+Description: senhas, códigos 2FA e notas seguras do Perspicio OS
+ Reúne um gerenciador de senhas, um autenticador (TOTP, HOTP e Steam) e notas
+ seguras. As senhas e os códigos ficam em dois cofres separados, no formato
+ KDBX 4 do KeePass e do KeePassXC, cifrados com AES-256 ou ChaCha20 e chave
+ derivada por Argon2id.
+ .
+ Importa de e exporta para KeePass, Bitwarden, Proton Pass, Firefox, Chrome,
+ Proton Authenticator, Google Authenticator, Aegis, 2FAS e Ente Auth.
+ .
+ Funciona sem internet: sem contas, sem nuvem, sem telemetria e sem serviços
+ em segundo plano.

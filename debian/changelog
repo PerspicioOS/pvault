@@ -1,0 +1,33 @@
+pvault (0.1.3) unstable; urgency=high
+
+  * Bloqueia sessões com gravação incerta e protege a recuperação em falta de memória.
+  * Limpa buffers de transferência e de arquivos-chave. Isola perfis de teste.
+
+ -- Perspicio OS <contato@perspicio.invalid>  Sat, 26 Dec 2026 09:20:00 -0300
+
+pvault (0.1.2) unstable; urgency=high
+
+  * Recuperação persistente de gravações duplas e preservação de conflitos.
+  * Verificação de sincronização, travas e permissões. Limpeza de segredos.
+
+ -- Perspicio OS <contato@perspicio.invalid>  Sat, 26 Dec 2026 08:00:00 -0300
+
+pvault (0.1.1) unstable; urgency=high
+
+  * Correções da revisão preliminar de segurança (PV-001 a PV-030); veja
+    docs/RELATORIO-0.1.1.md.
+  * Backups só substituem o cofre depois de autenticados por inteiro.
+  * Gravações de vários processos não se perdem mais.
+  * Nova dependência: libzxcvbn0, para avaliar a senha mestra.
+
+ -- Perspicio OS <contato@perspicio.invalid>  Fri, 25 Dec 2026 12:00:00 -0300
+
+pvault (0.1.0) unstable; urgency=medium
+
+  * Primeira versão: gerenciador de senhas, autenticador (TOTP, HOTP e Steam)
+    e notas seguras em dois cofres KDBX 4 separados.
+  * Importação e exportação dos formatos descritos em docs/FORMATOS.md.
+  * Bloqueio por inatividade, suspensão e bloqueio de tela; área de
+    transferência com prazo; gravação atômica e backups cifrados.
+
+ -- Perspicio OS <contato@perspicio.invalid>  Thu, 24 Dec 2026 22:00:00 -0300

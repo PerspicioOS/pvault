@@ -1,0 +1,5 @@
+otpauth://totp/GitHub:ana%40exemplo.com?secret=JBSWY3DPEHPK3PXP&issuer=GitHub&algorithm=SHA1&digits=6&period=30&codeDisplay=%7B%22pinned%22%3A%20true%2C%20%22trashed%22%3A%20false%2C%20%22tags%22%3A%20%5B%22Trabalho%22%5D%2C%20%22note%22%3A%20%22nota%20do%20Ente%22%7D
+otpauth://totp/Servi%C3%A7o%20A%C3%A7%C3%A3o:ana%2B2fa?secret=GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ&issuer=Servi%C3%A7o%20A%C3%A7%C3%A3o&algorithm=SHA256&digits=8&period=60
+otpauth://hotp/Banco:123?secret=GEZDGNBVGY3TQOJQ&issuer=Banco&algorithm=SHA1&digits=6&counter=7
+otpauth://steam/Steam:jogador?secret=JRZCL47CMXVOQMNP&issuer=Steam&algorithm=SHA1&digits=5&period=30
+otpauth://totp/GitHub:apagada?secret=JBSWY3DPEHPK3PXP&issuer=GitHub&algorithm=SHA1&digits=6&period=30&codeDisplay=%7B%22pinned%22%3A%20false%2C%20%22trashed%22%3A%20true%7D

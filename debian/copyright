@@ -1,0 +1,42 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: PVault
+Upstream-Contact: Perspicio OS <contato@perspicio.invalid>
+Source: https://github.com/PerspicioOS/pvault
+Comment: O código do PVault é MIT. Ele usa, por ligação dinâmica, bibliotecas
+ fornecidas pelo Debian: Qt 6 (LGPL-3), OpenSSL 3 (Apache-2.0), libsodium
+ (ISC), libargon2 (CC0-1.0 ou Apache-2.0), zlib (Zlib), zxing-cpp
+ (Apache-2.0), libarchive (BSD-2-Clause) e zxcvbn-c (Expat, com listas de
+ palavras CC-BY-SA-3.0). Nenhum código delas está incluído aqui. O inventário
+ completo está em THIRD-PARTY-LICENSES.md.
+
+Files: *
+Copyright: 2026 Perspicio OS
+License: MIT
+
+Files: src/app/glyphprovider.* src/app/singleinstance.* qml/controls/Glyph.qml
+ qml/controls/IconButton.qml qml/controls/ActionButton.qml
+ qml/controls/PageScroll.qml qml/controls/SettingRow.qml
+ qml/controls/SettingSwitch.qml qml/controls/OptionSelector.qml
+Copyright: 2026 Perspicio OS
+License: MIT
+Comment: Vindos da PStore e dos demais aplicativos do Perspicio OS (mesmo
+ autor, mesma licença).
+
+License: MIT
+ Permission is hereby granted, free of charge, to any person obtaining a
+ copy of this software and associated documentation files (the "Software"),
+ to deal in the Software without restriction, including without limitation
+ the rights to use, copy, modify, merge, publish, distribute, sublicense,
+ and/or sell copies of the Software, and to permit persons to whom the
+ Software is furnished to do so, subject to the following conditions:
+ .
+ The above copyright notice and this permission notice shall be included
+ in all copies or substantial portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+ OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+ MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+ IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

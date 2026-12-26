@@ -1,0 +1,4 @@
+﻿folder,favorite,type,name,notes,fields,reprompt,login_uri,login_username,login_password,login_totp
+Trabalho/Servidores,1,login,GitHub,"linha 1
+linha 2",Dica: a mesma,0,"https://github.com,https://gist.github.com",ana@exemplo.com,"s3nh@ ""ção"", <&>",JBSWY3DPEHPK3PXP
+,,note,Nota,texto secreto,,0,,,,

@@ -1,0 +1,35 @@
+.TH PVAULT 1 "2026-12-26" "PVault 0.1.3" "Perspicio OS"
+.SH NOME
+pvault \- senhas, códigos de verificação e notas seguras do Perspicio OS
+.SH SINOPSE
+.B pvault
+[\fIarquivo\fR]
+.SH DESCRIÇÃO
+Gerenciador de senhas, autenticador (TOTP, HOTP e Steam) e notas seguras em dois cofres KDBX 4
+separados. Com um cofre .kdbx como argumento, pergunta se deve usá\-lo ou importar os itens; com
+qualquer outro arquivo, inicia a importação. Senhas nunca são aceitas pela linha de comando.
+.SH OPÇÕES
+.TP
+.BR \-h ", " \-\-help
+Mostra a ajuda.
+.TP
+.BR \-v ", " \-\-version
+Mostra a versão.
+.SH ARQUIVOS
+.TP
+.I ~/.local/share/pvault/senhas.kdbx
+Cofre de senhas e notas.
+.TP
+.I ~/.local/share/pvault/autenticacao.kdbx
+Cofre de autenticação.
+.TP
+.I ~/.local/share/pvault/backups/
+Backups cifrados, até 10 por cofre.
+.TP
+.I ~/.config/Perspicio/PVault.conf
+Preferências. Não contém segredos.
+.TP
+.I ~/.local/share/pvault-transactions/pair.v1
+Registro de recuperação de dois cofres sob XDG_DATA_HOME.
+Preserve este arquivo e os temporários ocultos em caso de persistência incerta.
+Confira os caminhos originais e reabra os cofres com a mesma conta.

@@ -1,0 +1,4 @@
+name,url,username,password,note
+exemplo.com,https://exemplo.com/entrar,ana,"a""b,c","nota
+com duas linhas"
+sem.nota,https://sem.nota/,bia,çãé,

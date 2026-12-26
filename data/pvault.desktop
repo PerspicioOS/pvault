@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name=PVault
+GenericName=Password Manager
+GenericName[pt_BR]=Gerenciador de senhas
+Comment=Passwords, two-factor codes and secure notes
+Comment[pt_BR]=Senhas, códigos de verificação e notas seguras
+Exec=pvault %f
+TryExec=pvault
+Icon=pvault
+Terminal=false
+StartupNotify=true
+StartupWMClass=pvault
+Categories=Utility;Qt;
+MimeType=application/x-keepass2;
+Keywords=password;2fa;totp;otp;authenticator;keepass;kdbx;notes;senha;senhas;autenticador;verificação;cofre;notas;

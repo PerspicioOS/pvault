@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright (c) 2026 Perspicio OS -->
+<component type="desktop-application">
+  <id>org.perspicioos.pvault</id>
+  <launchable type="desktop-id">pvault.desktop</launchable>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>PVault</name>
+  <summary>Passwords, two-factor codes and secure notes for Perspicio OS</summary>
+  <summary xml:lang="pt-BR">Senhas, códigos de verificação e notas seguras do Perspicio OS</summary>
+  <developer id="org.perspicioos">
+    <name>Perspicio OS</name>
+  </developer>
+  <description>
+    <p>Password manager, authenticator and secure notes in two separate KeePass (KDBX 4) vaults.</p>
+    <p xml:lang="pt-BR">Gerenciador de senhas, autenticador e notas seguras em dois cofres KeePass (KDBX 4) separados.</p>
+    <ul>
+      <li>TOTP, HOTP and Steam codes, with QR codes</li>
+      <li>Import and export for the most used password managers and authenticators</li>
+      <li>Automatic lock and encrypted backups</li>
+    </ul>
+    <p>Works offline. No accounts, no cloud, no telemetry.</p>
+  </description>
+  <categories>
+    <category>Utility</category>
+    <category>Security</category>
+  </categories>
+  <url type="homepage">https://github.com/PerspicioOS/pvault</url>
+  <url type="bugtracker">https://github.com/PerspicioOS/pvault/issues</url>
+  <content_rating type="oars-1.1"/>
+  <provides>
+    <binary>pvault</binary>
+    <mediatype>application/x-keepass2</mediatype>
+  </provides>
+  <releases>
+    <release version="0.1.3" date="2026-12-26" urgency="high"><description><p>Bloqueio após gravação incerta, recuperação em falta de memória e limpeza de dados sensíveis.</p></description></release>
+    <release version="0.1.2" date="2026-12-26" urgency="high"><description><p>Correções de segurança, integridade e recuperação de cofres.</p></description></release>
+    <release version="0.1.1" date="2026-12-25" urgency="high">
+      <description>
+        <p>Security fixes: backups are authenticated before being restored, concurrent saves no longer lose data, and imports are all or nothing.</p>
+      </description>
+    </release>
+    <release version="0.1.0" date="2026-12-24">
+      <description>
+        <p>First version.</p>
+      </description>
+    </release>
+  </releases>
+</component>

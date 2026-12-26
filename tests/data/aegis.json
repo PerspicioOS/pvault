@@ -1,0 +1,101 @@
+{
+ "version": 1,
+ "header": {
+  "slots": null,
+  "params": null
+ },
+ "db": {
+  "version": 3,
+  "groups": [
+   {
+    "uuid": "0b1c2d3e-0000-4000-8000-000000000001",
+    "name": "Trabalho"
+   }
+  ],
+  "entries": [
+   {
+    "type": "totp",
+    "uuid": "4974fae7-aac4-4045-a4c2-9aa4db5ec834",
+    "name": "ana@exemplo.com",
+    "issuer": "GitHub",
+    "note": "nota do Aegis",
+    "favorite": false,
+    "icon": null,
+    "groups": [
+     "0b1c2d3e-0000-4000-8000-000000000001"
+    ],
+    "info": {
+     "secret": "JBSWY3DPEHPK3PXP",
+     "algo": "SHA1",
+     "digits": 6,
+     "period": 30
+    }
+   },
+   {
+    "type": "totp",
+    "uuid": "fc38e2f1-4734-4cb5-8f7c-671ab04d7594",
+    "name": "ana+2fa",
+    "issuer": "Serviço Ação",
+    "note": "",
+    "favorite": true,
+    "icon": null,
+    "groups": [],
+    "info": {
+     "secret": "GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ",
+     "algo": "SHA256",
+     "digits": 8,
+     "period": 60
+    }
+   },
+   {
+    "type": "hotp",
+    "uuid": "bba62e79-8f1c-4ce9-84ce-1553dacc95cf",
+    "name": "123",
+    "issuer": "Banco",
+    "note": "",
+    "favorite": false,
+    "icon": null,
+    "groups": [],
+    "info": {
+     "secret": "GEZDGNBVGY3TQOJQ",
+     "algo": "SHA1",
+     "digits": 6,
+     "counter": 7
+    }
+   },
+   {
+    "type": "steam",
+    "uuid": "2858bedc-1372-4f33-a2e3-0e6917051334",
+    "name": "jogador",
+    "issuer": "Steam",
+    "note": "",
+    "favorite": false,
+    "icon": null,
+    "groups": [],
+    "info": {
+     "secret": "JRZCL47CMXVOQMNP",
+     "algo": "SHA1",
+     "digits": 5,
+     "period": 30
+    }
+   },
+   {
+    "type": "motp",
+    "uuid": "f0e2d3c4-9f97-4f02-89c1-94c6a53b8ff1",
+    "name": "x",
+    "issuer": "mOTP",
+    "note": "",
+    "favorite": false,
+    "icon": null,
+    "groups": [],
+    "info": {
+     "secret": "JBSWY3DPEHPK3PXP",
+     "algo": "MD5",
+     "digits": 6,
+     "period": 10,
+     "pin": "1234"
+    }
+   }
+  ]
+ }
+}
